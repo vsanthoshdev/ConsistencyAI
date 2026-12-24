@@ -1,13 +1,4 @@
 
-# ============================================================
-# WEEK 03 - PYTHON COLLECTIONS
-# TOPIC: LISTS (1.1 TO 1.5)
-# ============================================================
-
-
-# ============================================================
-# 1.1 - INTRODUCTION TO LISTS
-# ============================================================
 
 # A list is an ordered and mutable collection.
 # It allows duplicate values and different data types.
@@ -40,9 +31,6 @@ print("Modified list:", numbers)
 print("Length:", len(numbers))
 
 
-# ============================================================
-# 1.2 - CREATING LISTS AND 2D LISTS
-# ============================================================
 
 # Method 1: Using square brackets
 a = [10, 20, 30]
@@ -89,10 +77,7 @@ correct[0][0] = 9
 print("Separate rows:", correct)
 
 
-# ============================================================
-# 1.3 - CRUD OPERATIONS
-# CRUD = CREATE, READ, UPDATE, DELETE
-# ============================================================
+
 
 # CREATE
 
@@ -158,12 +143,6 @@ items.clear()
 print("After clear:", items)
 
 
-# ============================================================
-# 1.4 - LIST SLICING
-# Syntax: list[start:stop:step]
-# Stop index is excluded.
-# ============================================================
-
 a = [0, 10, 20, 30, 40, 50]
 
 # Example 1: Basic slicing
@@ -195,9 +174,7 @@ copy_list = a[:]
 print("Copied list:", copy_list)
 
 
-# ============================================================
-# 1.5 - LIST METHODS AND TIME COMPLEXITY
-# ============================================================
+
 
 values = [40, 10, 30, 20]
 
@@ -244,9 +221,7 @@ new_list.clear()
 print("clear():", new_list)
 
 
-# ============================================================
-# TIME COMPLEXITY OF LIST OPERATIONS
-# ============================================================
+
 
 # Access by index       : O(1)
 # Update by index       : O(1)
@@ -266,9 +241,7 @@ print("clear():", new_list)
 # len()                 : O(1)
 
 
-# ============================================================
-# FIVE CODING PRACTICE PROBLEMS
-# ============================================================
+
 
 # Problem 1: Find the sum of all elements
 
@@ -320,58 +293,5 @@ print("Even numbers:", even)
 print("Odd numbers:", odd)
 
 
-# ============================================================
-# INTERVIEW QUESTIONS - QUICK REVISION
-# ============================================================
-
-# 1. What is a list?
-# A list is an ordered and mutable collection.
-
-# 2. Are duplicate values allowed?
-# Yes, lists allow duplicate values.
-
-# 3. Can a list store different data types?
-# Yes, a list can store different data types.
-
-# 4. What is indexing?
-# Indexing is accessing elements using their positions.
-
-# 5. What is negative indexing?
-# Negative indexing accesses elements from the end.
-
-# 6. What is slicing?
-# Slicing extracts a portion of a list.
-
-# 7. What is the difference between append() and extend()?
-# append() adds one element; extend() adds multiple elements.
-
-# 8. What is the difference between remove() and pop()?
-# remove() deletes by value; pop() deletes by index.
-
-# 9. What is a 2D list?
-# A 2D list is a list containing other lists.
-
-# 10. What is the time complexity of list indexing?
-# O(1).
-
-# 11. What is the time complexity of append()?
-# O(1) amortized.
-
-# 12. What is the time complexity of searching?
-# O(n).
-
-# 13. What does sort() do?
-# It sorts the list in ascending order by default.
-
-# 14. What does reverse() do?
-# It reverses the order of list elements.
-
-# 15. What is the difference between sort() and sorted()?
-# sort() modifies the original list.
-# sorted() returns a new sorted list.
 
 
-# ============================================================
-# END OF WEEK 03 - LISTS (1.1 TO 1.5)
-# BETTER THAN YESTERDAY!
-# ============================================================
