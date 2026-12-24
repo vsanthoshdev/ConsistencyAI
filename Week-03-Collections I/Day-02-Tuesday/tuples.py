@@ -1,13 +1,6 @@
 
-# ==========================================
-# WEEK 3 - DAY 2 (TUESDAY)
-# COLLECTIONS I - TUPLES
-# ==========================================
+ 2.1 WHAT IS A TUPLE AND WHY IT EXISTS?
 
-
-# ------------------------------------------
-# 2.1 WHAT IS A TUPLE AND WHY IT EXISTS?
-# ------------------------------------------
 
 # A tuple is an immutable ordered collection.
 # Immutable means we cannot change its elements
@@ -41,14 +34,8 @@ values = (10, 20, 10, 30, 20)
 print("Duplicate Values:", values)
 
 
-# ------------------------------------------
-# WHY IMMUTABILITY MATTERS
-# ------------------------------------------
 
-# 1. Safety: Values cannot be changed accidentally.
-# 2. Hashable: A tuple with hashable elements can
-#    be used as a dictionary key or set member.
-# 3. Fixed data: Useful for coordinates and records.
+
 
 coordinates = (10, 20)
 
@@ -58,9 +45,7 @@ print("Coordinates:", coordinates)
 #    for fixed collections.
 
 
-# ------------------------------------------
-# 2.2 CREATING TUPLES (MIND THE COMMA)
-# ------------------------------------------
+
 
 # Normal tuple
 t = (1, 2, 3)
@@ -99,11 +84,4 @@ print("From String:", from_str)
 print("Type of (5):", type((5)))
 print("Type of (5,):", type((5,)))
 
-# Remember:
-# A comma makes a single-element tuple,
-# not the parentheses.
 
-
-# ------------------------------------------
-# END OF 2.1 AND 2.2
-# ------------------------------------------
