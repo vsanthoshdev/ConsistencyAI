@@ -1,14 +1,5 @@
 
-# ============================================================
-# CONSISTENCY.AI - WEEK 03
-# COLLECTIONS I - PYTHON LISTS
-# TOPICS: 1.7 TO 1.10
-# ============================================================
-
-
-# ============================================================
-# 1.7 - LIST COMPREHENSIONS
-# ============================================================
+ 1.7 - LIST COMPREHENSIONS
 
 # A comprehension is a short way to create a new list.
 # Syntax: [expression for item in iterable if condition]
@@ -48,17 +39,7 @@ names = ["santhosh", "ravi", "asha"]
 upper_names = [name.upper() for name in names]
 print("Uppercase:", upper_names)
 
-# IMPORTANT:
-# Filter condition goes at the END.
-# [x for x in nums if condition]
-#
-# Conditional expression goes at the FRONT.
-# [a if condition else b for x in nums]
 
-
-# ============================================================
-# 1.8 - COPY SEMANTICS AND ALIASING
-# ============================================================
 
 # Example 1: Assignment creates an alias
 a = [1, 2, 3]
@@ -137,10 +118,6 @@ print("Correct method 1:", correct_add(1))
 print("Correct method 2:", correct_add(2))
 
 
-# ============================================================
-# 1.9 - LIST PITFALL CHECKLIST
-# ============================================================
-
 # Pitfall 1: sort() returns None
 
 nums = [30, 10, 20]
@@ -201,15 +178,7 @@ b.extend([3, 4])
 print("Using extend:", b)
 
 
-# ============================================================
-# 1.10 - LIST PROBLEMS: COMPANY STYLE
-# ============================================================
 
-
-# Q1. MOVE ALL ZEROS TO THE END
-# Difficulty: Medium
-# Pattern: Two pointers
-# Requirement: In-place modification, O(1) extra space.
 
 def move_zeros(nums):
     pos = 0
@@ -253,9 +222,7 @@ print("Q2:", second_largest([10, 10, 10]))
 
 
 # Q3. ROTATE A LIST TO THE RIGHT BY K POSITIONS
-# Difficulty: Medium
-# Pattern: Slicing
-# Requirement: Modify the original list.
+
 
 def rotate(nums, k):
     n = len(nums)
@@ -373,7 +340,3 @@ def product_except_self(nums):
 
 print("Q6:", product_except_self([1, 2, 3, 4]))
 
-
-# ============================================================
-# END OF TOPICS 1.7 TO 1.10
-# ============================================================
