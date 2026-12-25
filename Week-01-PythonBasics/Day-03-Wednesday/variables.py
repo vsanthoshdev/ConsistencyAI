@@ -232,14 +232,14 @@ a = 1
 b = 2
 c = 3
 a, b, c = c, a, b
-print(a, b, c)  # Output: 3 1 2
+print(a, b, c)  
 
 
 #problem #89.
 #Assign multiple values then swap two of them
 x, y, z = 1, 2, 3
 x, y = y, x
-print(x, y, z)  # Output: 2 1 3
+print(x, y, z)  
 
 
 
